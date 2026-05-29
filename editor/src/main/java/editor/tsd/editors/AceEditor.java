@@ -205,6 +205,9 @@ public class AceEditor implements Editor, ScaleGestureDetector.OnScaleGestureLis
       case Language.JSON:
         aceJSInterface.languageMode = "json";
         break;
+      case Language.YAML:
+        aceJSInterface.languageMode = "yaml";
+        break;
     }
     aceEditor.loadUrl("javascript:setLanguageMode()");
   }

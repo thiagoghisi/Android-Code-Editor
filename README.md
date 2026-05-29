@@ -46,6 +46,7 @@ Please keep a backup of files that you are trying to edit with Android Code Edit
     - [x] XML
     - [x] Markdown
     - [x] JSON
+    - [x] YAML
 - [ ] Code Completion
 
 ## Thanks to

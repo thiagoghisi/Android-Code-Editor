@@ -54,6 +54,10 @@ public class FileIcon {
         case "md":
           imageview.setImageResource(R.drawable.language_markdown);
           break;
+        case "yaml":
+        case "yml":
+          imageview.setImageResource(R.drawable.language_yaml);
+          break;
         default:
           imageview.setImageResource(R.drawable.icon_file);
           break;

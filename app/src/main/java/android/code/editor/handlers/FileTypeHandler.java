@@ -65,6 +65,8 @@ public class FileTypeHandler {
         case "js":
         case "md":
         case "json":
+        case "yaml":
+        case "yml":
           view.setOnClickListener(
               new View.OnClickListener() {
                 @Override

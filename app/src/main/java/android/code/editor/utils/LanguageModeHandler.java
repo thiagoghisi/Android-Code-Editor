@@ -37,6 +37,8 @@ public class LanguageModeHandler {
       return Language.Kt;
     } else if (ext.equals("json")) {
       return Language.JSON;
+    } else if (ext.equals("yaml") || ext.equals("yml")) {
+      return Language.YAML;
     } else {
       return Language.UNKNOWN;
     }

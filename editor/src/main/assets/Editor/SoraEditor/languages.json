@@ -56,8 +56,14 @@
     {
       "grammar": "Editor/SoraEditor/json/syntaxes/json.tmLanguage.json",
       "name": "json",
-      "scopeName": "source.json", 
+      "scopeName": "source.json",
       "languageConfiguration": "Editor/SoraEditor/json/language-configuration.json"
+    },
+    {
+      "grammar": "Editor/SoraEditor/yaml/syntaxes/yaml.tmLanguage.json",
+      "name": "yaml",
+      "scopeName": "source.yaml",
+      "languageConfiguration": "Editor/SoraEditor/yaml/language-configuration.json"
     }
   ]
 }
